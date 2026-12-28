@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>伏字堂</title>
+<meta name="description" content="伏字堂は、クリエイター・蝣鵺がホラーの小説・ゲーム・動画を発表するブランドです。">
+<link rel="canonical" href="https://fusejidou.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="伏字堂">
+<meta property="og:title" content="伏字堂">
+<meta property="og:description" content="見せない怖さを、小説とゲーム、動画で。">
+<meta property="og:url" content="https://fusejidou.github.io/">
+<meta property="og:image" content="https://fusejidou.github.io/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' fill='%238b1a1a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--wall:#141414;--deep:#0c0c0c;--red:#8b1a1a;--bone:#f4f0e6;--steel:#6f7d7f;--steel2:#5c696c;--card:#eef0e6;--ink:#1d2527;--light:#e8e2d3;--text:#e0dbcf;--heat:#d9534a;
+--min:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--wall);color:var(--text);font:16px/1.85 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans CJK JP",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:5px}
+:focus-visible{outline:3px solid var(--heat);outline-offset:3px}
+h1,h2,h3{font-family:var(--min);line-height:1.35;margin:0;font-weight:700}
+h2{font-size:clamp(26px,4vw,36px)}
+p{margin:0;max-width:36em;line-break:strict}
+.in{max-width:1120px;margin:auto;padding:0 24px}
+
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);min-height:min(82vh,760px)}
+.hero .say{padding:28px 32px 48px max(24px,calc((100vw - 1120px)/2 + 24px));display:flex;flex-direction:column}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+h1{margin:auto 0 36px}
+h1 img{position:static;display:block;width:min(100%,420px);height:auto}
+.lead{font-family:var(--min);font-size:clamp(20px,2.1vw,26px);line-height:1.8;margin-bottom:auto}
+.hero figure{margin:0;position:relative}
+.hero figure img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:18% 50%;display:block}
+.hero figcaption{position:absolute;right:0;bottom:0;background:var(--deep);padding:4px 14px;font-size:13px}
+
+.cab{background:var(--deep);padding:72px 0 80px}
+.cab h2{margin-bottom:28px}
+.box{background:var(--steel2);padding:12px;display:grid;gap:10px}
+details{background:var(--steel)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:24px;align-items:center;padding:22px 26px;box-shadow:inset 0 1px #93a1a1,inset 0 -2px #465255}
+summary::-webkit-details-marker{display:none}
+summary h3{justify-self:start;background:var(--card);color:var(--ink);border:4px solid #a9b4b1;outline:1px solid #465255;padding:8px 18px;font-size:clamp(18px,2.4vw,24px)}
+summary i{height:16px;border-radius:3px;background:linear-gradient(#c6d0cd,#7c898a 55%,#465255);box-shadow:0 5px 0 #4f5c5f}
+summary:hover i{translate:0 2px}
+.paper{background:var(--card);color:var(--ink);margin:0 18px;padding:28px clamp(18px,4vw,44px) 32px;display:grid;gap:14px}
+.paper .kind{font-weight:700}
+.paper .spec{font-size:14px;color:#465255}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.go a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--ink);color:#fff;text-decoration:none}
+.go a:hover{background:#3b4a4d}
+
+.me{padding-block:80px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.me h2{margin-bottom:18px}
+.me p+p{margin-top:14px}
+.me ul{list-style:none;margin:0;padding:0}
+.me li a{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid #45423c;text-decoration:none}
+.me li b{color:var(--light)}
+.me li a:hover span{text-decoration:underline}
+.name{font-family:var(--min);font-size:clamp(52px,7vw,84px);line-height:1.2;color:var(--light);font-weight:700}
+.shop{background:var(--bone);color:#1b1b1b}
+.shop .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr);gap:56px;align-items:center;padding-block:48px}
+.shop img{display:block;width:100%;max-width:720px;height:auto}
+.shop h2{margin-bottom:12px}
+.shop .go{margin-top:18px}
+.go .buy{background:var(--red)}.go .buy:hover{background:#a52323}
+footer{background:var(--deep);padding:28px 0;font-size:14px}
+@media(max-width:760px){
+ .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+ .hero .say{padding:12px 24px 36px}
+ h1{margin:32px auto 28px}
+ .hero .lead{text-align:center}
+ .hero figure{order:-1;aspect-ratio:5/4}
+ .hero figure img{object-position:25% 50%}
+ .cab{padding:52px 0}
+ .cab .in{padding:0 12px}.cab h2{padding:0 12px}
+ summary{grid-template-columns:minmax(0,1fr) 52px;padding:18px 14px;gap:14px}
+ .paper{margin:0 8px}
+ .shop .in{grid-template-columns:minmax(0,1fr);gap:20px;padding:32px 24px 48px}
+ .me{grid-template-columns:minmax(0,1fr);gap:48px;padding-block:56px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="say">
+    <nav aria-label="ページ内"><a href="#works">作品</a><a href="#shop">ショップ</a><a href="#creator">クリエイター</a><a href="#links">リンク</a></nav>
+    <h1><img src="logo.png" width="420" height="210" alt="伏字堂 FUSEJIDO"></h1>
+    <p class="lead">見せない怖さを、<br>小説とゲーム、動画で。</p>
+  </div>
+  <figure><img src="office.jpg" alt="夜の事務所。書類棚と机があり、机には夜間受付の電話と開いた日誌が置かれている"><figcaption>『空室はありません』より</figcaption></figure>
+</header>
+<main>
+<section class="cab" id="works"><div class="in">
+  <h2>作品</h2>
+  <div class="box">
+    <details open>
+      <summary><h3>空室はありません</h3><i></i></summary>
+      <div class="paper">
+        <p class="kind">調査アドベンチャーゲーム／ブラウザ／日本語・英語</p>
+        <p>1998年12月1日の夜。あなたは不動産管理会社の事務所で、朝まで電話番をする。鳴った電話を取り、棚の書類と日誌を照らし合わせていく。</p>
+        <div class="go"><a href="https://fusejidou.itch.io/no-vacancy">第1夜を遊ぶ</a><a href="https://ofuse.me/fusejidou">開発を支援する</a></div>
+      </div>
+    </details>
+    <details open>
+      <summary><h3>片靴事件・取材記録</h3><i></i></summary>
+      <div class="paper">
+        <p class="kind">中編小説／ヒトコワ・モキュメンタリー</p>
+        <p>死刑囚・久住透は、本当に人を殺したのか。</p>
+        <p>冤罪を疑うひとりのライターが、十か月にわたって関係者を訪ね歩いた。<br>証言、手紙、現場に残された片方の靴。<br>集められた言葉は、少しずつ、ひとつの輪郭を描きはじめる。</p>
+        <p>これは、その取材記録である。</p>
+        <p class="spec">文学フリマ東京43（2026年11月8日）で頒布した作品です。<br>伏字堂で販売している本は、A5判・無線綴じ、二段組86ページ。Kindle版は仕様が異なります。</p>
+        <div class="go"><a href="https://www.amazon.co.jp/dp/B0HNPVPDN9">Kindle版を見る</a><a href="https://yuyaharry.base.shop/items/167116998">伏字堂で買う</a></div>
+      </div>
+    </details>
+    <details open>
+      <summary><h3>とおくのひと</h3><i></i></summary>
+      <div class="paper">
+        <p class="kind">YouTubeチャンネル／短い物語</p>
+        <p>忙しい毎日の、すき間に。<br>遠くの誰かの、話・記録を、お届けしています。</p>
+        <p>泣いた話。怖かった話。愛した話。<br>それから、「受信記録」。<br>回収した場所は、伏せています。</p>
+        <p>この話は、どこかで本当に起きたことかもしれない。</p>
+        <div class="go"><a href="https://www.youtube.com/channel/UCAlQ7HE2xr1JCEE-g1PwRbQ">YouTubeで見る</a></div>
+      </div>
+    </details>
+  </div>
+</div></section>
+<section class="shop" id="shop"><div class="in">
+  <picture><source media="(max-width:760px)" srcset="banner.png" width="640" height="200"><img src="banner-shop.png" width="720" height="160" alt="伏字堂 FUSEJIDO ホラー作家・蝣鵺の店"></picture>
+  <div>
+    <h2>ネットショップ</h2>
+    <p>伏字堂の作品をBASEで販売しています。</p>
+    <div class="go"><a class="buy" href="https://yuyaharry.base.shop/">ショップを開く</a></div>
+  </div>
+</div></section>
+<div class="in me">
+  <section id="creator">
+    <h2>クリエイター</h2>
+    <p class="name">蝣鵺</p>
+    <p>Yuya</p>
+    <p>伏字堂の小説、ゲーム、動画を手がけるホラー作家。怪談、人の怖さを描く話、記録の体裁をとった話などを書いています。</p>
+    <p>noteでは本の感想を連載し、配信チャンネル「蝣鵺とるり」にも出演中です。</p>
+  </section>
+  <section id="links">
+    <h2>リンク・連絡先</h2>
+    <ul>
+      <li><a href="https://x.com/yuya_fender"><b>X</b><span>お知らせとご連絡はこちら</span></a></li>
+      <li><a href="https://note.com/yuya_harry"><b>note</b><span>本の感想と読みもの</span></a></li>
+      <li><a href="https://www.youtube.com/channel/UCAlQ7HE2xr1JCEE-g1PwRbQ"><b>YouTube</b><span>短い物語「とおくのひと」</span></a></li>
+      <li><a href="https://www.twitch.tv/yuya_to_ruri"><b>Twitch</b><span>配信「蝣鵺とるり」</span></a></li>
+      <li><a href="https://lit.link/yuya_fender"><b>lit.link</b><span>Kindle作品とその他のリンク</span></a></li>
+    </ul>
+  </section>
+</div>
+</main>
+<footer><div class="in">© 伏字堂／蝣鵺</div></footer>
+</body>
+</html>
